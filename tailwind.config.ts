@@ -26,7 +26,10 @@ export default {
 				foreground: 'hsl(var(--foreground))',
 				primary: {
 					DEFAULT: 'hsl(var(--primary))',
-					foreground: 'hsl(var(--primary-foreground))'
+					foreground: 'hsl(var(--primary-foreground))',
+					coral: 'hsl(var(--primary-coral))',
+					pink: 'hsl(var(--primary-pink))',
+					purple: 'hsl(var(--primary-purple))'
 				},
 				secondary: {
 					DEFAULT: 'hsl(var(--secondary))',
